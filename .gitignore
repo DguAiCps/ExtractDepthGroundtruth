@@ -3,3 +3,5 @@ build
 outputs
 datasets/ICL-NUIM
 datasets/remode
+datasets/TUM/*
+datasets
